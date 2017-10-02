@@ -1,4 +1,6 @@
-    <h1>IMSI Service Contract</h1>
+## IMSI Service Contract
+
+*Note:* The {resourceType} parameter for all operations are defined here: [IMSI Schema Definition](http://openiz.org/artifacts/0.9.7/imsi/)
 
 <table class="table table-bordered" border="1">
         <thead><tr><th>Resource</th><th>Operation</th><th>Description</th></tr></thead>
