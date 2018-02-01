@@ -3,6 +3,12 @@
 The OpenIZ administration console permits the remote administration of an
 OpenIZ server without the need of using the web based administration tools.
 
+## Table of Contents
+
++ [1.0 Command Line Options](#10-command-line-options)
++ [2.0 Command Structure](#20-command-structure)
++ [3.0 Administrative Commands](#30-administrative-commands)
+
 ## 1.0 Command Line Options
 
 **Tool:** oizac.exe
@@ -22,7 +28,7 @@ The following parameters are supported by the OpenIZ administration console:
 | proxy | Sets the proxy address for connection | --proxy=http://localhost:8888 |
 | help | Show help and exit | --help |
 
-## Command Structure
+## 2.0 Command Structure
 
 When launching the administrative console you will be presented with the default 
 command prompt:
